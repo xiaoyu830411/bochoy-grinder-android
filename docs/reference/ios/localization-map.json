@@ -1,0 +1,5903 @@
+{
+  "schemaVersion": 1,
+  "generator": "tools/import_localization.py",
+  "source": {
+    "file": "bochoy-grinder-ios/BochoyGrinder/Localizable.xcstrings",
+    "sha256": "117d9cc4fa5ab79fcfb375c687d12826af55744cbc96157cd997d86b24e7b0eb",
+    "sourceLanguage": "en",
+    "catalogVersion": "1.0",
+    "frozenIosCommit": "53a372380283eb29d94252a58a8a8a792273472b"
+  },
+  "outputs": {
+    "en": "values/strings.xml",
+    "zh-Hans": "values-zh-rCN/strings.xml",
+    "mapping": "docs/reference/ios/localization-map.json"
+  },
+  "summary": {
+    "xcstringsKeys": 374,
+    "activeXcstringsKeys": 367,
+    "omittedXcstringsKeys": 7,
+    "stringResources": 371,
+    "pluralResources": 1,
+    "syntheticResources": 1,
+    "platformResources": 4,
+    "totalResourcesPerLocale": 372,
+    "perLocale": {
+      "en": {
+        "string": 371,
+        "plurals": 1,
+        "pluralItems": 2,
+        "formattedFalse": 1
+      },
+      "zh-Hans": {
+        "string": 371,
+        "plurals": 1,
+        "pluralItems": 1,
+        "formattedFalse": 1
+      }
+    }
+  },
+  "namingRules": [
+    "Strip printf format tokens (e.g. %lld, %1$lld, %@) from the xcstrings key.",
+    "Insert underscores at camelCase/PascalCase and acronym boundaries.",
+    "Replace runs of dots, spaces, hyphens, and other non-alphanumeric characters with a single underscore.",
+    "Trim leading/trailing underscores, collapse repeated underscores, and lowercase.",
+    "Prefix 'str_' if the result is empty or starts with a digit; fail on any name collision."
+  ],
+  "placeholderRules": {
+    "%@ / %s": "%N$s (1-based positional string argument)",
+    "%lld / %ld / %d / %i / %u": "%N$d (1-based positional integer argument)",
+    "explicit %N$...": "preserves explicit argument index N",
+    "implicit specifiers": "numbered sequentially %1$..., %2$..., ... in order of appearance",
+    "literal % without placeholders": "kept as single % with formatted=\"false\" so getString() does not show %%"
+  },
+  "keyMap": {
+    "action.back": "action_back",
+    "action.cancel": "action_cancel",
+    "action.connect": "action_connect",
+    "action.continue": "action_continue",
+    "action.delete": "action_delete",
+    "action.deleteGrinder": "action_delete_grinder",
+    "action.disconnect": "action_disconnect",
+    "action.done": "action_done",
+    "action.edit": "action_edit",
+    "action.finish": "action_finish",
+    "action.ok": "action_ok",
+    "action.reactivate": "action_reactivate",
+    "action.recheck": "action_recheck",
+    "action.retry": "action_retry",
+    "action.save": "action_save",
+    "action.scan": "action_scan",
+    "action.send": "action_send",
+    "action.skip": "action_skip",
+    "action.slideToStart": "action_slide_to_start",
+    "action.slideToStop": "action_slide_to_stop",
+    "action.slideWaiting": "action_slide_waiting",
+    "action.start": "action_start",
+    "action.stop": "action_stop",
+    "action.stopScan": "action_stop_scan",
+    "action.unbind": "action_unbind",
+    "action.unlink": "action_unlink",
+    "app.brand": "app_brand",
+    "beans.delete.message": "beans_delete_message",
+    "beans.delete.named %@": "beans_delete_named",
+    "beans.delete.title": "beans_delete_title",
+    "beans.edit": "beans_edit",
+    "beans.empty": "beans_empty",
+    "beans.empty.title": "beans_empty_title",
+    "beans.favorite": "beans_favorite",
+    "beans.finished": "beans_finished",
+    "beans.form.description": "beans_form_description",
+    "beans.heading": "beans_heading",
+    "beans.hint": "beans_hint",
+    "beans.linkProfile": "beans_link_profile",
+    "beans.name.field": "beans_name_field",
+    "beans.name.placeholder": "beans_name_placeholder",
+    "beans.new": "beans_new",
+    "beans.noProfiles": "beans_no_profiles",
+    "beans.noProfiles.title": "beans_no_profiles_title",
+    "beans.noResults": "beans_no_results",
+    "beans.noResults.title": "beans_no_results_title",
+    "beans.noRoaster": "beans_no_roaster",
+    "beans.overall": "beans_overall",
+    "beans.overall.hint": "beans_overall_hint",
+    "beans.photo.add": "beans_photo_add",
+    "beans.photo.camera": "beans_photo_camera",
+    "beans.photo.library": "beans_photo_library",
+    "beans.photo.preview": "beans_photo_preview",
+    "beans.profileCount %lld": "beans_profile_count",
+    "beans.profiles": "beans_profiles",
+    "beans.rate": "beans_rate",
+    "beans.rating": "beans_rating",
+    "beans.rating.save": "beans_rating_save",
+    "beans.roaster.field": "beans_roaster_field",
+    "beans.roaster.placeholder": "beans_roaster_placeholder",
+    "beans.save": "beans_save",
+    "beans.saveChanges": "beans_save_changes",
+    "beans.search.close": "beans_search_close",
+    "beans.search.placeholder": "beans_search_placeholder",
+    "beans.subtitle": "beans_subtitle",
+    "beans.taste": "beans_taste",
+    "beans.taste.hint": "beans_taste_hint",
+    "beans.unfavorite": "beans_unfavorite",
+    "beans.used.hint": "beans_used_hint",
+    "beans.used.label": "beans_used_label",
+    "brand.connected": "brand_connected",
+    "brand.disconnected": "brand_disconnected",
+    "bubble-milk-tea": "bubble_milk_tea",
+    "cappuccino": "cappuccino",
+    "capture.autosave %lld": "capture_autosave",
+    "capture.beanWeight": "capture_bean_weight",
+    "capture.editable": "capture_editable",
+    "capture.groundWeight": "capture_ground_weight",
+    "capture.humidity": "capture_humidity",
+    "capture.save": "capture_save",
+    "capture.section": "capture_section",
+    "capture.temperature": "capture_temperature",
+    "capture.title": "capture_title",
+    "caramel-macchiato": "caramel_macchiato",
+    "cold-brew": "cold_brew",
+    "diagnostics.description": "diagnostics_description",
+    "diagnostics.export": "diagnostics_export",
+    "diagnostics.share": "diagnostics_share",
+    "drinks.crop.confirm": "drinks_crop_confirm",
+    "drinks.crop.hint": "drinks_crop_hint",
+    "drinks.crop.title": "drinks_crop_title",
+    "drinks.delete.confirm %lld": "drinks_delete_confirm",
+    "drinks.delete.confirm.zero": "drinks_delete_confirm_zero",
+    "drinks.delete.message %lld": "drinks_delete_message",
+    "drinks.delete.title": "drinks_delete_title",
+    "drinks.edit": "drinks_edit",
+    "drinks.edit.heading": "drinks_edit_heading",
+    "drinks.empty": "drinks_empty",
+    "drinks.empty.title": "drinks_empty_title",
+    "drinks.form.description": "drinks_form_description",
+    "drinks.icon.camera": "drinks_icon_camera",
+    "drinks.icon.change": "drinks_icon_change",
+    "drinks.icon.library": "drinks_icon_library",
+    "drinks.icon.photoLibrary": "drinks_icon_photo_library",
+    "drinks.icon.restore": "drinks_icon_restore",
+    "drinks.name.exists": "drinks_name_exists",
+    "drinks.name.heading": "drinks_name_heading",
+    "drinks.name.label": "drinks_name_label",
+    "drinks.name.placeholder": "drinks_name_placeholder",
+    "drinks.new": "drinks_new",
+    "drinks.profileCount %lld": "drinks_profile_count",
+    "drinks.save": "drinks_save",
+    "drinks.subtitle": "drinks_subtitle",
+    "drinks.unnamed": "drinks_unnamed",
+    "error.bluetooth": "error_bluetooth",
+    "error.connect": "error_connect",
+    "error.start.message": "error_start_message",
+    "error.stop.failed": "error_stop_failed",
+    "error.title": "error_title",
+    "espresso": "espresso",
+    "flat-white": "flat_white",
+    "grinder.busy": "grinder_busy",
+    "grinder.delete.keepUnassigned": "grinder_delete_keep_unassigned",
+    "grinder.delete.newDefault": "grinder_delete_new_default",
+    "grinder.delete.note": "grinder_delete_note",
+    "grinder.delete.profiles %lld": "grinder_delete_profiles",
+    "grinder.delete.selectDefault": "grinder_delete_select_default",
+    "grinder.delete.transfer": "grinder_delete_transfer",
+    "grinder.edit": "grinder_edit",
+    "grinder.name.field": "grinder_name_field",
+    "grinder.not.connected": "grinder_not_connected",
+    "grinder.save": "grinder_save",
+    "home.heading": "home_heading",
+    "home.hint": "home_hint",
+    "hot-americano": "hot_americano",
+    "iced-americano": "iced_americano",
+    "iced-latte": "iced_latte",
+    "iced-lemon-tea": "iced_lemon_tea",
+    "latte": "latte",
+    "mocha": "mocha",
+    "multi.continue": "multi_continue",
+    "multi.continue.heading": "multi_continue_heading",
+    "multi.continue.hint": "multi_continue_hint",
+    "multi.doNotQuit": "multi_do_not_quit",
+    "multi.endRemaining": "multi_end_remaining",
+    "multi.endRemaining.confirm": "multi_end_remaining_confirm",
+    "multi.endRemaining.message": "multi_end_remaining_message",
+    "multi.endRemaining.title": "multi_end_remaining_title",
+    "multi.nextCheck %lld": "multi_next_check",
+    "multi.physicalStop": "multi_physical_stop",
+    "multi.ready.heading": "multi_ready_heading",
+    "multi.ready.hint": "multi_ready_hint",
+    "multi.stepProgress %lld %lld": "multi_step_progress",
+    "multi.stop.message": "multi_stop_message",
+    "multi.title": "multi_title",
+    "multi.waiting.heading": "multi_waiting_heading",
+    "multi.waiting.hint": "multi_waiting_hint",
+    "onboarding.bluetooth": "onboarding_bluetooth",
+    "onboarding.connectFailed": "onboarding_connect_failed",
+    "onboarding.connectHome": "onboarding_connect_home",
+    "onboarding.connecting": "onboarding_connecting",
+    "onboarding.defaultName": "onboarding_default_name",
+    "onboarding.firstSetup": "onboarding_first_setup",
+    "onboarding.found %lld": "onboarding_found",
+    "onboarding.grinderKind %@": "onboarding_grinder_kind",
+    "onboarding.nameHint": "onboarding_name_hint",
+    "onboarding.nameLabel": "onboarding_name_label",
+    "onboarding.namePlaceholder": "onboarding_name_placeholder",
+    "onboarding.rescan": "onboarding_rescan",
+    "onboarding.scanning": "onboarding_scanning",
+    "onboarding.scanningHint": "onboarding_scanning_hint",
+    "onboarding.selectHint": "onboarding_select_hint",
+    "onboarding.signal.good": "onboarding_signal_good",
+    "onboarding.signal.strong": "onboarding_signal_strong",
+    "onboarding.skip": "onboarding_skip",
+    "onboarding.subtitle": "onboarding_subtitle",
+    "onboarding.title": "onboarding_title",
+    "params.addStep": "params_add_step",
+    "params.deleteStep": "params_delete_step",
+    "params.dose": "params_dose",
+    "params.dose.saved": "params_dose_saved",
+    "params.feed": "params_feed",
+    "params.grind": "params_grind",
+    "params.grinder.label": "params_grinder_label",
+    "params.grinder.required": "params_grinder_required",
+    "params.grinder.unassigned": "params_grinder_unassigned",
+    "params.hint": "params_hint",
+    "params.motor": "params_motor",
+    "params.section": "params_section",
+    "params.send.notice": "params_send_notice",
+    "params.sending": "params_sending",
+    "params.step %lld": "params_step",
+    "params.title": "params_title",
+    "profiles.addBean": "profiles_add_bean",
+    "profiles.addBean.hint": "profiles_add_bean_hint",
+    "profiles.allLinked": "profiles_all_linked",
+    "profiles.allLinked.title": "profiles_all_linked_title",
+    "profiles.associate.new.accept": "profiles_associate_new_accept",
+    "profiles.associate.new.count %lld": "profiles_associate_new_count",
+    "profiles.associate.new.dismiss": "profiles_associate_new_dismiss",
+    "profiles.associate.new.note": "profiles_associate_new_note",
+    "profiles.associate.new.title": "profiles_associate_new_title",
+    "profiles.badge.new": "profiles_badge_new",
+    "profiles.beans.hint": "profiles_beans_hint",
+    "profiles.delete.message": "profiles_delete_message",
+    "profiles.delete.title": "profiles_delete_title",
+    "profiles.editCurrent": "profiles_edit_current",
+    "profiles.empty": "profiles_empty",
+    "profiles.empty.title": "profiles_empty_title",
+    "profiles.grinder.add": "profiles_grinder_add",
+    "profiles.grinder.heading": "profiles_grinder_heading",
+    "profiles.grinder.hint": "profiles_grinder_hint",
+    "profiles.grinder.use": "profiles_grinder_use",
+    "profiles.heading": "profiles_heading",
+    "profiles.linkedBeans": "profiles_linked_beans",
+    "profiles.linkedCount %lld": "profiles_linked_count",
+    "profiles.name.heading": "profiles_name_heading",
+    "profiles.name.hint": "profiles_name_hint",
+    "profiles.name.placeholder": "profiles_name_placeholder",
+    "profiles.new": "profiles_new",
+    "profiles.newLong": "profiles_new_long",
+    "profiles.noBeans": "profiles_no_beans",
+    "profiles.save": "profiles_save",
+    "profiles.selectedCount %lld": "profiles_selected_count",
+    "profiles.showFinished": "profiles_show_finished",
+    "profiles.stepCount %lld": "profiles_step_count",
+    "profiles.subtitle": "profiles_subtitle",
+    "profiles.unlink.message": "profiles_unlink_message",
+    "profiles.unlink.title": "profiles_unlink_title",
+    "profiles.unlinked": "profiles_unlinked",
+    "push.not.in.place": "push_not_in_place",
+    "push.unconfirmed": "push_unconfirmed",
+    "ready.alreadyInPlace": "ready_already_in_place",
+    "ready.busyHint": "ready_busy_hint",
+    "ready.caption": "ready_caption",
+    "ready.connected": "ready_connected",
+    "ready.connectingAndChecking": "ready_connecting_and_checking",
+    "ready.deviceReady": "ready_device_ready",
+    "ready.heading": "ready_heading",
+    "ready.kicker %@": "ready_kicker",
+    "ready.notice": "ready_notice",
+    "ready.parameterAdjusting": "ready_parameter_adjusting",
+    "ready.physical": "ready_physical",
+    "ready.physicalGrinding": "ready_physical_grinding",
+    "ready.physicalPrompt": "ready_physical_prompt",
+    "ready.preparing": "ready_preparing",
+    "ready.readyHint": "ready_ready_hint",
+    "ready.resync": "ready_resync",
+    "ready.resyncRequired": "ready_resync_required",
+    "ready.retryConnection": "ready_retry_connection",
+    "ready.sent": "ready_sent",
+    "ready.statePending": "ready_state_pending",
+    "ready.stepReady %lld": "ready_step_ready",
+    "ready.stepSyncing %lld": "ready_step_syncing",
+    "ready.syncFailedHeading": "ready_sync_failed_heading",
+    "ready.syncFailedHint": "ready_sync_failed_hint",
+    "ready.syncingHeading": "ready_syncing_heading",
+    "ready.syncingHint": "ready_syncing_hint",
+    "ready.title": "ready_title",
+    "record.add": "record_add",
+    "record.after": "record_after",
+    "record.after.hint": "record_after_hint",
+    "record.annotation": "record_annotation",
+    "record.beans": "record_beans",
+    "record.brewTime": "record_brew_time",
+    "record.complete": "record_complete",
+    "record.config": "record_config",
+    "record.current": "record_current",
+    "record.delete.message": "record_delete_message",
+    "record.delete.title": "record_delete_title",
+    "record.detail": "record_detail",
+    "record.drink": "record_drink",
+    "record.duration %lld": "record_duration",
+    "record.empty": "record_empty",
+    "record.empty.title": "record_empty_title",
+    "record.endedAt": "record_ended_at",
+    "record.executedSteps %lld %lld": "record_executed_steps",
+    "record.grinder": "record_grinder",
+    "record.incomplete": "record_incomplete",
+    "record.liquidWeight": "record_liquid_weight",
+    "record.manual": "record_manual",
+    "record.manualStop": "record_manual_stop",
+    "record.multiStepManualHint": "record_multi_step_manual_hint",
+    "record.notes": "record_notes",
+    "record.origin.app": "record_origin_app",
+    "record.origin.physical": "record_origin_physical",
+    "record.pending": "record_pending",
+    "record.physical": "record_physical",
+    "record.rating": "record_rating",
+    "record.reconcile": "record_reconcile",
+    "record.reconcileNew": "record_reconcile_new",
+    "record.save": "record_save",
+    "record.select": "record_select",
+    "record.snapshot": "record_snapshot",
+    "record.startedAt": "record_started_at",
+    "record.stepCount %lld": "record_step_count",
+    "record.unrated": "record_unrated",
+    "records.disabled": "records_disabled",
+    "records.filter.all": "records_filter_all",
+    "records.noPending": "records_no_pending",
+    "records.noPending.title": "records_no_pending_title",
+    "records.subtitle": "records_subtitle",
+    "safety.acknowledge": "safety_acknowledge",
+    "safety.bluetooth.body": "safety_bluetooth_body",
+    "safety.bluetooth.title": "safety_bluetooth_title",
+    "safety.compatibility": "safety_compatibility",
+    "safety.manual.body": "safety_manual_body",
+    "safety.manual.title": "safety_manual_title",
+    "safety.monitor.body": "safety_monitor_body",
+    "safety.monitor.title": "safety_monitor_title",
+    "safety.stop.body": "safety_stop_body",
+    "safety.stop.title": "safety_stop_title",
+    "safety.title": "safety_title",
+    "session.completed": "session_completed",
+    "session.elapsed": "session_elapsed",
+    "session.stop.message": "session_stop_message",
+    "session.unconfirmed": "session_unconfirmed",
+    "settings.appControlDisabled": "settings_app_control_disabled",
+    "settings.appControlDisabled.hint": "settings_app_control_disabled_hint",
+    "settings.control": "settings_control",
+    "settings.default": "settings_default",
+    "settings.grinders": "settings_grinders",
+    "settings.hint": "settings_hint",
+    "settings.language": "settings_language",
+    "settings.language.en": "settings_language_en",
+    "settings.language.system": "settings_language_system",
+    "settings.language.zhHans": "settings_language_zh_hans",
+    "settings.pairGrinder": "settings_pair_grinder",
+    "settings.paired": "settings_paired",
+    "settings.pairedCount %lld": "settings_paired_count",
+    "settings.recordNewGrinds": "settings_record_new_grinds",
+    "settings.recordNewGrinds.hint": "settings_record_new_grinds_hint",
+    "settings.records": "settings_records",
+    "settings.safety": "settings_safety",
+    "settings.scanning": "settings_scanning",
+    "settings.setDefault": "settings_set_default",
+    "settings.subtitle": "settings_subtitle",
+    "start.failed": "start_failed",
+    "start.unconfirmed": "start_unconfirmed",
+    "state.connected": "state_connected",
+    "state.connecting": "state_connecting",
+    "state.dirty": "state_dirty",
+    "state.grinding": "state_grinding",
+    "state.notConnected": "state_not_connected",
+    "state.starting": "state_starting",
+    "state.system": "state_system",
+    "state.unknown": "state_unknown",
+    "tab.beans": "tab_beans",
+    "tab.drinks": "tab_drinks",
+    "tab.records": "tab_records",
+    "tab.settings": "tab_settings",
+    "taste.acidity": "taste_acidity",
+    "taste.acidity.note": "taste_acidity_note",
+    "taste.astringency": "taste_astringency",
+    "taste.astringency.note": "taste_astringency_note",
+    "taste.bitterness": "taste_bitterness",
+    "taste.bitterness.note": "taste_bitterness_note",
+    "taste.sweetness": "taste_sweetness",
+    "taste.sweetness.note": "taste_sweetness_note",
+    "toast.bean.finished": "toast_bean_finished",
+    "toast.bean.reactivated": "toast_bean_reactivated",
+    "toast.bean.saved": "toast_bean_saved",
+    "toast.drink.deleted": "toast_drink_deleted",
+    "toast.drink.saved": "toast_drink_saved",
+    "toast.drink.updated": "toast_drink_updated",
+    "toast.saved": "toast_saved",
+    "unit.second.short": "unit_second_short"
+  },
+  "resources": {
+    "action_back": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "action.back",
+      "active": true,
+      "locales": {
+        "en": "string/action_back",
+        "zh-Hans": "string/action_back"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "action_cancel": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "action.cancel",
+      "active": true,
+      "locales": {
+        "en": "string/action_cancel",
+        "zh-Hans": "string/action_cancel"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "action_connect": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "action.connect",
+      "active": true,
+      "locales": {
+        "en": "string/action_connect",
+        "zh-Hans": "string/action_connect"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "action_continue": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "action.continue",
+      "active": true,
+      "locales": {
+        "en": "string/action_continue",
+        "zh-Hans": "string/action_continue"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "action_delete": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "action.delete",
+      "active": true,
+      "locales": {
+        "en": "string/action_delete",
+        "zh-Hans": "string/action_delete"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "action_delete_grinder": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "action.deleteGrinder",
+      "active": true,
+      "locales": {
+        "en": "string/action_delete_grinder",
+        "zh-Hans": "string/action_delete_grinder"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "action_disconnect": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "action.disconnect",
+      "active": true,
+      "locales": {
+        "en": "string/action_disconnect",
+        "zh-Hans": "string/action_disconnect"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "action_done": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "action.done",
+      "active": true,
+      "locales": {
+        "en": "string/action_done",
+        "zh-Hans": "string/action_done"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "action_edit": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "action.edit",
+      "active": true,
+      "locales": {
+        "en": "string/action_edit",
+        "zh-Hans": "string/action_edit"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "action_finish": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "action.finish",
+      "active": true,
+      "locales": {
+        "en": "string/action_finish",
+        "zh-Hans": "string/action_finish"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "action_ok": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "action.ok",
+      "active": true,
+      "locales": {
+        "en": "string/action_ok",
+        "zh-Hans": "string/action_ok"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "action_reactivate": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "action.reactivate",
+      "active": true,
+      "locales": {
+        "en": "string/action_reactivate",
+        "zh-Hans": "string/action_reactivate"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "action_recheck": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "action.recheck",
+      "active": true,
+      "locales": {
+        "en": "string/action_recheck",
+        "zh-Hans": "string/action_recheck"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "action_retry": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "action.retry",
+      "active": true,
+      "locales": {
+        "en": "string/action_retry",
+        "zh-Hans": "string/action_retry"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "action_save": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "action.save",
+      "active": true,
+      "locales": {
+        "en": "string/action_save",
+        "zh-Hans": "string/action_save"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "action_scan": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "action.scan",
+      "active": true,
+      "locales": {
+        "en": "string/action_scan",
+        "zh-Hans": "string/action_scan"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "action_send": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "action.send",
+      "active": true,
+      "locales": {
+        "en": "string/action_send",
+        "zh-Hans": "string/action_send"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "action_skip": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "action.skip",
+      "active": true,
+      "locales": {
+        "en": "string/action_skip",
+        "zh-Hans": "string/action_skip"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "action_slide_to_start": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "action.slideToStart",
+      "active": true,
+      "locales": {
+        "en": "string/action_slide_to_start",
+        "zh-Hans": "string/action_slide_to_start"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "action_slide_to_stop": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "action.slideToStop",
+      "active": true,
+      "locales": {
+        "en": "string/action_slide_to_stop",
+        "zh-Hans": "string/action_slide_to_stop"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "action_slide_waiting": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "action.slideWaiting",
+      "active": true,
+      "locales": {
+        "en": "string/action_slide_waiting",
+        "zh-Hans": "string/action_slide_waiting"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "action_start": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "action.start",
+      "active": true,
+      "locales": {
+        "en": "string/action_start",
+        "zh-Hans": "string/action_start"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "action_stop": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "action.stop",
+      "active": true,
+      "locales": {
+        "en": "string/action_stop",
+        "zh-Hans": "string/action_stop"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "action_stop_scan": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "action.stopScan",
+      "active": true,
+      "locales": {
+        "en": "string/action_stop_scan",
+        "zh-Hans": "string/action_stop_scan"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "action_unbind": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "action.unbind",
+      "active": true,
+      "locales": {
+        "en": "string/action_unbind",
+        "zh-Hans": "string/action_unbind"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "action_unlink": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "action.unlink",
+      "active": true,
+      "locales": {
+        "en": "string/action_unlink",
+        "zh-Hans": "string/action_unlink"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "app_brand": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "app.brand",
+      "active": true,
+      "locales": {
+        "en": "string/app_brand",
+        "zh-Hans": "string/app_brand"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "app_name": {
+      "androidType": "string",
+      "origin": "android-app-identity",
+      "xcstringsKey": null,
+      "active": false,
+      "locales": {
+        "en": "string/app_name",
+        "zh-Hans": "string/app_name"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": [
+        "Added for AndroidManifest android:label=\"@string/app_name\"; mirrors xcstrings key 'app.brand' (preserved separately as app_brand)."
+      ]
+    },
+    "beans_delete_message": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "beans.delete.message",
+      "active": true,
+      "locales": {
+        "en": "string/beans_delete_message",
+        "zh-Hans": "string/beans_delete_message"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "beans_delete_named": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "beans.delete.named %@",
+      "active": true,
+      "locales": {
+        "en": "string/beans_delete_named",
+        "zh-Hans": "string/beans_delete_named"
+      },
+      "arguments": [
+        {
+          "index": 1,
+          "androidType": "%@",
+          "androidSpecifier": "%1$%@",
+          "sourceSpecifiers": [
+            "%@"
+          ]
+        }
+      ],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "beans_delete_title": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "beans.delete.title",
+      "active": true,
+      "locales": {
+        "en": "string/beans_delete_title",
+        "zh-Hans": "string/beans_delete_title"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "beans_edit": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "beans.edit",
+      "active": true,
+      "locales": {
+        "en": "string/beans_edit",
+        "zh-Hans": "string/beans_edit"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "beans_empty": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "beans.empty",
+      "active": true,
+      "locales": {
+        "en": "string/beans_empty",
+        "zh-Hans": "string/beans_empty"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "beans_empty_title": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "beans.empty.title",
+      "active": true,
+      "locales": {
+        "en": "string/beans_empty_title",
+        "zh-Hans": "string/beans_empty_title"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "beans_favorite": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "beans.favorite",
+      "active": true,
+      "locales": {
+        "en": "string/beans_favorite",
+        "zh-Hans": "string/beans_favorite"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "beans_finished": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "beans.finished",
+      "active": true,
+      "locales": {
+        "en": "string/beans_finished",
+        "zh-Hans": "string/beans_finished"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "beans_form_description": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "beans.form.description",
+      "active": true,
+      "locales": {
+        "en": "string/beans_form_description",
+        "zh-Hans": "string/beans_form_description"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "beans_heading": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "beans.heading",
+      "active": true,
+      "locales": {
+        "en": "string/beans_heading",
+        "zh-Hans": "string/beans_heading"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "beans_hint": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "beans.hint",
+      "active": true,
+      "locales": {
+        "en": "string/beans_hint",
+        "zh-Hans": "string/beans_hint"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "beans_link_profile": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "beans.linkProfile",
+      "active": true,
+      "locales": {
+        "en": "string/beans_link_profile",
+        "zh-Hans": "string/beans_link_profile"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "beans_name_field": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "beans.name.field",
+      "active": true,
+      "locales": {
+        "en": "string/beans_name_field",
+        "zh-Hans": "string/beans_name_field"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "beans_name_placeholder": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "beans.name.placeholder",
+      "active": true,
+      "locales": {
+        "en": "string/beans_name_placeholder",
+        "zh-Hans": "string/beans_name_placeholder"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "beans_new": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "beans.new",
+      "active": true,
+      "locales": {
+        "en": "string/beans_new",
+        "zh-Hans": "string/beans_new"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "beans_no_profiles": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "beans.noProfiles",
+      "active": true,
+      "locales": {
+        "en": "string/beans_no_profiles",
+        "zh-Hans": "string/beans_no_profiles"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "beans_no_profiles_title": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "beans.noProfiles.title",
+      "active": true,
+      "locales": {
+        "en": "string/beans_no_profiles_title",
+        "zh-Hans": "string/beans_no_profiles_title"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "beans_no_results": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "beans.noResults",
+      "active": true,
+      "locales": {
+        "en": "string/beans_no_results",
+        "zh-Hans": "string/beans_no_results"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "beans_no_results_title": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "beans.noResults.title",
+      "active": true,
+      "locales": {
+        "en": "string/beans_no_results_title",
+        "zh-Hans": "string/beans_no_results_title"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "beans_no_roaster": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "beans.noRoaster",
+      "active": true,
+      "locales": {
+        "en": "string/beans_no_roaster",
+        "zh-Hans": "string/beans_no_roaster"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "beans_overall": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "beans.overall",
+      "active": true,
+      "locales": {
+        "en": "string/beans_overall",
+        "zh-Hans": "string/beans_overall"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "beans_overall_hint": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "beans.overall.hint",
+      "active": true,
+      "locales": {
+        "en": "string/beans_overall_hint",
+        "zh-Hans": "string/beans_overall_hint"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "beans_photo_add": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "beans.photo.add",
+      "active": true,
+      "locales": {
+        "en": "string/beans_photo_add",
+        "zh-Hans": "string/beans_photo_add"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "beans_photo_camera": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "beans.photo.camera",
+      "active": true,
+      "locales": {
+        "en": "string/beans_photo_camera",
+        "zh-Hans": "string/beans_photo_camera"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "beans_photo_library": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "beans.photo.library",
+      "active": true,
+      "locales": {
+        "en": "string/beans_photo_library",
+        "zh-Hans": "string/beans_photo_library"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "beans_photo_preview": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "beans.photo.preview",
+      "active": true,
+      "locales": {
+        "en": "string/beans_photo_preview",
+        "zh-Hans": "string/beans_photo_preview"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "beans_profile_count": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "beans.profileCount %lld",
+      "active": true,
+      "locales": {
+        "en": "string/beans_profile_count",
+        "zh-Hans": "string/beans_profile_count"
+      },
+      "arguments": [
+        {
+          "index": 1,
+          "androidType": "%lld",
+          "androidSpecifier": "%1$%lld",
+          "sourceSpecifiers": [
+            "%lld"
+          ]
+        }
+      ],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "beans_profiles": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "beans.profiles",
+      "active": true,
+      "locales": {
+        "en": "string/beans_profiles",
+        "zh-Hans": "string/beans_profiles"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "beans_rate": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "beans.rate",
+      "active": true,
+      "locales": {
+        "en": "string/beans_rate",
+        "zh-Hans": "string/beans_rate"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "beans_rating": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "beans.rating",
+      "active": true,
+      "locales": {
+        "en": "string/beans_rating",
+        "zh-Hans": "string/beans_rating"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "beans_rating_save": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "beans.rating.save",
+      "active": true,
+      "locales": {
+        "en": "string/beans_rating_save",
+        "zh-Hans": "string/beans_rating_save"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "beans_roaster_field": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "beans.roaster.field",
+      "active": true,
+      "locales": {
+        "en": "string/beans_roaster_field",
+        "zh-Hans": "string/beans_roaster_field"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "beans_roaster_placeholder": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "beans.roaster.placeholder",
+      "active": true,
+      "locales": {
+        "en": "string/beans_roaster_placeholder",
+        "zh-Hans": "string/beans_roaster_placeholder"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "beans_save": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "beans.save",
+      "active": true,
+      "locales": {
+        "en": "string/beans_save",
+        "zh-Hans": "string/beans_save"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "beans_save_changes": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "beans.saveChanges",
+      "active": true,
+      "locales": {
+        "en": "string/beans_save_changes",
+        "zh-Hans": "string/beans_save_changes"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "beans_search_close": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "beans.search.close",
+      "active": true,
+      "locales": {
+        "en": "string/beans_search_close",
+        "zh-Hans": "string/beans_search_close"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "beans_search_placeholder": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "beans.search.placeholder",
+      "active": true,
+      "locales": {
+        "en": "string/beans_search_placeholder",
+        "zh-Hans": "string/beans_search_placeholder"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "beans_subtitle": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "beans.subtitle",
+      "active": true,
+      "locales": {
+        "en": "string/beans_subtitle",
+        "zh-Hans": "string/beans_subtitle"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "beans_taste": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "beans.taste",
+      "active": true,
+      "locales": {
+        "en": "string/beans_taste",
+        "zh-Hans": "string/beans_taste"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "beans_taste_hint": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "beans.taste.hint",
+      "active": true,
+      "locales": {
+        "en": "string/beans_taste_hint",
+        "zh-Hans": "string/beans_taste_hint"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "beans_unfavorite": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "beans.unfavorite",
+      "active": true,
+      "locales": {
+        "en": "string/beans_unfavorite",
+        "zh-Hans": "string/beans_unfavorite"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "beans_used_hint": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "beans.used.hint",
+      "active": true,
+      "locales": {
+        "en": "string/beans_used_hint",
+        "zh-Hans": "string/beans_used_hint"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "beans_used_label": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "beans.used.label",
+      "active": true,
+      "locales": {
+        "en": "string/beans_used_label",
+        "zh-Hans": "string/beans_used_label"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "brand_connected": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "brand.connected",
+      "active": true,
+      "locales": {
+        "en": "string/brand_connected",
+        "zh-Hans": "string/brand_connected"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "brand_disconnected": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "brand.disconnected",
+      "active": true,
+      "locales": {
+        "en": "string/brand_disconnected",
+        "zh-Hans": "string/brand_disconnected"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "bubble_milk_tea": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "bubble-milk-tea",
+      "active": true,
+      "locales": {
+        "en": "string/bubble_milk_tea",
+        "zh-Hans": "string/bubble_milk_tea"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "cappuccino": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "cappuccino",
+      "active": true,
+      "locales": {
+        "en": "string/cappuccino",
+        "zh-Hans": "string/cappuccino"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "capture_autosave": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "capture.autosave %lld",
+      "active": true,
+      "locales": {
+        "en": "string/capture_autosave",
+        "zh-Hans": "string/capture_autosave"
+      },
+      "arguments": [
+        {
+          "index": 1,
+          "androidType": "%lld",
+          "androidSpecifier": "%1$%lld",
+          "sourceSpecifiers": [
+            "%lld"
+          ]
+        }
+      ],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "capture_bean_weight": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "capture.beanWeight",
+      "active": true,
+      "locales": {
+        "en": "string/capture_bean_weight",
+        "zh-Hans": "string/capture_bean_weight"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "capture_editable": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "capture.editable",
+      "active": true,
+      "locales": {
+        "en": "string/capture_editable",
+        "zh-Hans": "string/capture_editable"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "capture_ground_weight": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "capture.groundWeight",
+      "active": true,
+      "locales": {
+        "en": "string/capture_ground_weight",
+        "zh-Hans": "string/capture_ground_weight"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "capture_humidity": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "capture.humidity",
+      "active": true,
+      "locales": {
+        "en": "string/capture_humidity",
+        "zh-Hans": "string/capture_humidity"
+      },
+      "arguments": [],
+      "formatted": false,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "capture_save": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "capture.save",
+      "active": true,
+      "locales": {
+        "en": "string/capture_save",
+        "zh-Hans": "string/capture_save"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "capture_section": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "capture.section",
+      "active": true,
+      "locales": {
+        "en": "string/capture_section",
+        "zh-Hans": "string/capture_section"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "capture_temperature": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "capture.temperature",
+      "active": true,
+      "locales": {
+        "en": "string/capture_temperature",
+        "zh-Hans": "string/capture_temperature"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "capture_title": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "capture.title",
+      "active": true,
+      "locales": {
+        "en": "string/capture_title",
+        "zh-Hans": "string/capture_title"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "caramel_macchiato": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "caramel-macchiato",
+      "active": true,
+      "locales": {
+        "en": "string/caramel_macchiato",
+        "zh-Hans": "string/caramel_macchiato"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "cold_brew": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "cold-brew",
+      "active": true,
+      "locales": {
+        "en": "string/cold_brew",
+        "zh-Hans": "string/cold_brew"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "diagnostics_description": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "diagnostics.description",
+      "active": true,
+      "locales": {
+        "en": "string/diagnostics_description",
+        "zh-Hans": "string/diagnostics_description"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "diagnostics_export": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "diagnostics.export",
+      "active": true,
+      "locales": {
+        "en": "string/diagnostics_export",
+        "zh-Hans": "string/diagnostics_export"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "diagnostics_share": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "diagnostics.share",
+      "active": true,
+      "locales": {
+        "en": "string/diagnostics_share",
+        "zh-Hans": "string/diagnostics_share"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "drinks_crop_confirm": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "drinks.crop.confirm",
+      "active": true,
+      "locales": {
+        "en": "string/drinks_crop_confirm",
+        "zh-Hans": "string/drinks_crop_confirm"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "drinks_crop_hint": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "drinks.crop.hint",
+      "active": true,
+      "locales": {
+        "en": "string/drinks_crop_hint",
+        "zh-Hans": "string/drinks_crop_hint"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "drinks_crop_title": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "drinks.crop.title",
+      "active": true,
+      "locales": {
+        "en": "string/drinks_crop_title",
+        "zh-Hans": "string/drinks_crop_title"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "drinks_delete_confirm": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "drinks.delete.confirm %lld",
+      "active": true,
+      "locales": {
+        "en": "string/drinks_delete_confirm",
+        "zh-Hans": "string/drinks_delete_confirm"
+      },
+      "arguments": [
+        {
+          "index": 1,
+          "androidType": "%lld",
+          "androidSpecifier": "%1$%lld",
+          "sourceSpecifiers": [
+            "%lld"
+          ]
+        }
+      ],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "drinks_delete_confirm_zero": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "drinks.delete.confirm.zero",
+      "active": true,
+      "locales": {
+        "en": "string/drinks_delete_confirm_zero",
+        "zh-Hans": "string/drinks_delete_confirm_zero"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "drinks_delete_message": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "drinks.delete.message %lld",
+      "active": true,
+      "locales": {
+        "en": "string/drinks_delete_message",
+        "zh-Hans": "string/drinks_delete_message"
+      },
+      "arguments": [
+        {
+          "index": 1,
+          "androidType": "%lld",
+          "androidSpecifier": "%1$%lld",
+          "sourceSpecifiers": [
+            "%lld"
+          ]
+        }
+      ],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "drinks_delete_title": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "drinks.delete.title",
+      "active": true,
+      "locales": {
+        "en": "string/drinks_delete_title",
+        "zh-Hans": "string/drinks_delete_title"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "drinks_edit": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "drinks.edit",
+      "active": true,
+      "locales": {
+        "en": "string/drinks_edit",
+        "zh-Hans": "string/drinks_edit"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "drinks_edit_heading": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "drinks.edit.heading",
+      "active": true,
+      "locales": {
+        "en": "string/drinks_edit_heading",
+        "zh-Hans": "string/drinks_edit_heading"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "drinks_empty": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "drinks.empty",
+      "active": true,
+      "locales": {
+        "en": "string/drinks_empty",
+        "zh-Hans": "string/drinks_empty"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "drinks_empty_title": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "drinks.empty.title",
+      "active": true,
+      "locales": {
+        "en": "string/drinks_empty_title",
+        "zh-Hans": "string/drinks_empty_title"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "drinks_form_description": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "drinks.form.description",
+      "active": true,
+      "locales": {
+        "en": "string/drinks_form_description",
+        "zh-Hans": "string/drinks_form_description"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "drinks_icon_camera": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "drinks.icon.camera",
+      "active": true,
+      "locales": {
+        "en": "string/drinks_icon_camera",
+        "zh-Hans": "string/drinks_icon_camera"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "drinks_icon_change": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "drinks.icon.change",
+      "active": true,
+      "locales": {
+        "en": "string/drinks_icon_change",
+        "zh-Hans": "string/drinks_icon_change"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "drinks_icon_library": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "drinks.icon.library",
+      "active": true,
+      "locales": {
+        "en": "string/drinks_icon_library",
+        "zh-Hans": "string/drinks_icon_library"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "drinks_icon_photo_library": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "drinks.icon.photoLibrary",
+      "active": true,
+      "locales": {
+        "en": "string/drinks_icon_photo_library",
+        "zh-Hans": "string/drinks_icon_photo_library"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "drinks_icon_restore": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "drinks.icon.restore",
+      "active": true,
+      "locales": {
+        "en": "string/drinks_icon_restore",
+        "zh-Hans": "string/drinks_icon_restore"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "drinks_move_down": {
+      "androidType": "string",
+      "origin": "android-platform",
+      "xcstringsKey": null,
+      "active": false,
+      "locales": {
+        "en": "string/drinks_move_down",
+        "zh-Hans": "string/drinks_move_down"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": [
+        "TalkBack action for moving a drink down."
+      ]
+    },
+    "drinks_move_up": {
+      "androidType": "string",
+      "origin": "android-platform",
+      "xcstringsKey": null,
+      "active": false,
+      "locales": {
+        "en": "string/drinks_move_up",
+        "zh-Hans": "string/drinks_move_up"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": [
+        "TalkBack action for moving a drink up."
+      ]
+    },
+    "drinks_name_exists": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "drinks.name.exists",
+      "active": true,
+      "locales": {
+        "en": "string/drinks_name_exists",
+        "zh-Hans": "string/drinks_name_exists"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "drinks_name_heading": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "drinks.name.heading",
+      "active": true,
+      "locales": {
+        "en": "string/drinks_name_heading",
+        "zh-Hans": "string/drinks_name_heading"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "drinks_name_label": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "drinks.name.label",
+      "active": true,
+      "locales": {
+        "en": "string/drinks_name_label",
+        "zh-Hans": "string/drinks_name_label"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "drinks_name_placeholder": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "drinks.name.placeholder",
+      "active": true,
+      "locales": {
+        "en": "string/drinks_name_placeholder",
+        "zh-Hans": "string/drinks_name_placeholder"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "drinks_new": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "drinks.new",
+      "active": true,
+      "locales": {
+        "en": "string/drinks_new",
+        "zh-Hans": "string/drinks_new"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "drinks_profile_count": {
+      "androidType": "plurals",
+      "origin": "xcstrings",
+      "xcstringsKey": "drinks.profileCount %lld",
+      "active": true,
+      "locales": {
+        "en": "plurals/drinks_profile_count",
+        "zh-Hans": "plurals/drinks_profile_count"
+      },
+      "arguments": [
+        {
+          "index": 1,
+          "androidType": "%lld",
+          "androidSpecifier": "%1$%lld",
+          "sourceSpecifiers": [
+            "%lld"
+          ]
+        }
+      ],
+      "formatted": true,
+      "pluralCategories": {
+        "en": [
+          "one",
+          "other"
+        ],
+        "zh-Hans": [
+          "other"
+        ]
+      },
+      "notes": []
+    },
+    "drinks_save": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "drinks.save",
+      "active": true,
+      "locales": {
+        "en": "string/drinks_save",
+        "zh-Hans": "string/drinks_save"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "drinks_subtitle": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "drinks.subtitle",
+      "active": true,
+      "locales": {
+        "en": "string/drinks_subtitle",
+        "zh-Hans": "string/drinks_subtitle"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "drinks_unnamed": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "drinks.unnamed",
+      "active": true,
+      "locales": {
+        "en": "string/drinks_unnamed",
+        "zh-Hans": "string/drinks_unnamed"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "error_bluetooth": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "error.bluetooth",
+      "active": true,
+      "locales": {
+        "en": "string/error_bluetooth",
+        "zh-Hans": "string/error_bluetooth"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "error_connect": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "error.connect",
+      "active": true,
+      "locales": {
+        "en": "string/error_connect",
+        "zh-Hans": "string/error_connect"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "error_start_message": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "error.start.message",
+      "active": true,
+      "locales": {
+        "en": "string/error_start_message",
+        "zh-Hans": "string/error_start_message"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "error_stop_failed": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "error.stop.failed",
+      "active": true,
+      "locales": {
+        "en": "string/error_stop_failed",
+        "zh-Hans": "string/error_stop_failed"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "error_title": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "error.title",
+      "active": true,
+      "locales": {
+        "en": "string/error_title",
+        "zh-Hans": "string/error_title"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "espresso": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "espresso",
+      "active": true,
+      "locales": {
+        "en": "string/espresso",
+        "zh-Hans": "string/espresso"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "flat_white": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "flat-white",
+      "active": true,
+      "locales": {
+        "en": "string/flat_white",
+        "zh-Hans": "string/flat_white"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "grinder_busy": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "grinder.busy",
+      "active": true,
+      "locales": {
+        "en": "string/grinder_busy",
+        "zh-Hans": "string/grinder_busy"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "grinder_delete_keep_unassigned": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "grinder.delete.keepUnassigned",
+      "active": true,
+      "locales": {
+        "en": "string/grinder_delete_keep_unassigned",
+        "zh-Hans": "string/grinder_delete_keep_unassigned"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "grinder_delete_new_default": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "grinder.delete.newDefault",
+      "active": true,
+      "locales": {
+        "en": "string/grinder_delete_new_default",
+        "zh-Hans": "string/grinder_delete_new_default"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "grinder_delete_note": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "grinder.delete.note",
+      "active": true,
+      "locales": {
+        "en": "string/grinder_delete_note",
+        "zh-Hans": "string/grinder_delete_note"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "grinder_delete_profiles": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "grinder.delete.profiles %lld",
+      "active": true,
+      "locales": {
+        "en": "string/grinder_delete_profiles",
+        "zh-Hans": "string/grinder_delete_profiles"
+      },
+      "arguments": [
+        {
+          "index": 1,
+          "androidType": "%lld",
+          "androidSpecifier": "%1$%lld",
+          "sourceSpecifiers": [
+            "%lld"
+          ]
+        }
+      ],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "grinder_delete_select_default": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "grinder.delete.selectDefault",
+      "active": true,
+      "locales": {
+        "en": "string/grinder_delete_select_default",
+        "zh-Hans": "string/grinder_delete_select_default"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "grinder_delete_transfer": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "grinder.delete.transfer",
+      "active": true,
+      "locales": {
+        "en": "string/grinder_delete_transfer",
+        "zh-Hans": "string/grinder_delete_transfer"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "grinder_edit": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "grinder.edit",
+      "active": true,
+      "locales": {
+        "en": "string/grinder_edit",
+        "zh-Hans": "string/grinder_edit"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "grinder_name_field": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "grinder.name.field",
+      "active": true,
+      "locales": {
+        "en": "string/grinder_name_field",
+        "zh-Hans": "string/grinder_name_field"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "grinder_not_connected": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "grinder.not.connected",
+      "active": true,
+      "locales": {
+        "en": "string/grinder_not_connected",
+        "zh-Hans": "string/grinder_not_connected"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "grinder_save": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "grinder.save",
+      "active": true,
+      "locales": {
+        "en": "string/grinder_save",
+        "zh-Hans": "string/grinder_save"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "home_heading": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "home.heading",
+      "active": true,
+      "locales": {
+        "en": "string/home_heading",
+        "zh-Hans": "string/home_heading"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "home_hint": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "home.hint",
+      "active": true,
+      "locales": {
+        "en": "string/home_hint",
+        "zh-Hans": "string/home_hint"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "hot_americano": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "hot-americano",
+      "active": true,
+      "locales": {
+        "en": "string/hot_americano",
+        "zh-Hans": "string/hot_americano"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "iced_americano": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "iced-americano",
+      "active": true,
+      "locales": {
+        "en": "string/iced_americano",
+        "zh-Hans": "string/iced_americano"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "iced_latte": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "iced-latte",
+      "active": true,
+      "locales": {
+        "en": "string/iced_latte",
+        "zh-Hans": "string/iced_latte"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "iced_lemon_tea": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "iced-lemon-tea",
+      "active": true,
+      "locales": {
+        "en": "string/iced_lemon_tea",
+        "zh-Hans": "string/iced_lemon_tea"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "latte": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "latte",
+      "active": true,
+      "locales": {
+        "en": "string/latte",
+        "zh-Hans": "string/latte"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "mocha": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "mocha",
+      "active": true,
+      "locales": {
+        "en": "string/mocha",
+        "zh-Hans": "string/mocha"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "multi_continue": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "multi.continue",
+      "active": true,
+      "locales": {
+        "en": "string/multi_continue",
+        "zh-Hans": "string/multi_continue"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "multi_continue_heading": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "multi.continue.heading",
+      "active": true,
+      "locales": {
+        "en": "string/multi_continue_heading",
+        "zh-Hans": "string/multi_continue_heading"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "multi_continue_hint": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "multi.continue.hint",
+      "active": true,
+      "locales": {
+        "en": "string/multi_continue_hint",
+        "zh-Hans": "string/multi_continue_hint"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "multi_do_not_quit": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "multi.doNotQuit",
+      "active": true,
+      "locales": {
+        "en": "string/multi_do_not_quit",
+        "zh-Hans": "string/multi_do_not_quit"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "multi_end_remaining": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "multi.endRemaining",
+      "active": true,
+      "locales": {
+        "en": "string/multi_end_remaining",
+        "zh-Hans": "string/multi_end_remaining"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "multi_end_remaining_confirm": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "multi.endRemaining.confirm",
+      "active": true,
+      "locales": {
+        "en": "string/multi_end_remaining_confirm",
+        "zh-Hans": "string/multi_end_remaining_confirm"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "multi_end_remaining_message": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "multi.endRemaining.message",
+      "active": true,
+      "locales": {
+        "en": "string/multi_end_remaining_message",
+        "zh-Hans": "string/multi_end_remaining_message"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "multi_end_remaining_title": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "multi.endRemaining.title",
+      "active": true,
+      "locales": {
+        "en": "string/multi_end_remaining_title",
+        "zh-Hans": "string/multi_end_remaining_title"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "multi_next_check": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "multi.nextCheck %lld",
+      "active": true,
+      "locales": {
+        "en": "string/multi_next_check",
+        "zh-Hans": "string/multi_next_check"
+      },
+      "arguments": [
+        {
+          "index": 1,
+          "androidType": "%lld",
+          "androidSpecifier": "%1$%lld",
+          "sourceSpecifiers": [
+            "%lld"
+          ]
+        }
+      ],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "multi_physical_stop": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "multi.physicalStop",
+      "active": true,
+      "locales": {
+        "en": "string/multi_physical_stop",
+        "zh-Hans": "string/multi_physical_stop"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "multi_ready_heading": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "multi.ready.heading",
+      "active": true,
+      "locales": {
+        "en": "string/multi_ready_heading",
+        "zh-Hans": "string/multi_ready_heading"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "multi_ready_hint": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "multi.ready.hint",
+      "active": true,
+      "locales": {
+        "en": "string/multi_ready_hint",
+        "zh-Hans": "string/multi_ready_hint"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "multi_step_progress": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "multi.stepProgress %lld %lld",
+      "active": true,
+      "locales": {
+        "en": "string/multi_step_progress",
+        "zh-Hans": "string/multi_step_progress"
+      },
+      "arguments": [
+        {
+          "index": 1,
+          "androidType": "%1$lld",
+          "androidSpecifier": "%1$%1$lld",
+          "sourceSpecifiers": [
+            "%1$lld"
+          ]
+        },
+        {
+          "index": 2,
+          "androidType": "%2$lld",
+          "androidSpecifier": "%2$%2$lld",
+          "sourceSpecifiers": [
+            "%2$lld"
+          ]
+        }
+      ],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "multi_stop_message": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "multi.stop.message",
+      "active": true,
+      "locales": {
+        "en": "string/multi_stop_message",
+        "zh-Hans": "string/multi_stop_message"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "multi_title": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "multi.title",
+      "active": true,
+      "locales": {
+        "en": "string/multi_title",
+        "zh-Hans": "string/multi_title"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "multi_waiting_heading": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "multi.waiting.heading",
+      "active": true,
+      "locales": {
+        "en": "string/multi_waiting_heading",
+        "zh-Hans": "string/multi_waiting_heading"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "multi_waiting_hint": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "multi.waiting.hint",
+      "active": true,
+      "locales": {
+        "en": "string/multi_waiting_hint",
+        "zh-Hans": "string/multi_waiting_hint"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "notification_permission_denied": {
+      "androidType": "string",
+      "origin": "android-platform",
+      "xcstringsKey": null,
+      "active": false,
+      "locales": {
+        "en": "string/notification_permission_denied",
+        "zh-Hans": "string/notification_permission_denied"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": [
+        "Android notification-permission feedback; grinding is not blocked."
+      ]
+    },
+    "onboarding_bluetooth": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "onboarding.bluetooth",
+      "active": true,
+      "locales": {
+        "en": "string/onboarding_bluetooth",
+        "zh-Hans": "string/onboarding_bluetooth"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "onboarding_connect_failed": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "onboarding.connectFailed",
+      "active": true,
+      "locales": {
+        "en": "string/onboarding_connect_failed",
+        "zh-Hans": "string/onboarding_connect_failed"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "onboarding_connect_home": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "onboarding.connectHome",
+      "active": true,
+      "locales": {
+        "en": "string/onboarding_connect_home",
+        "zh-Hans": "string/onboarding_connect_home"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "onboarding_connecting": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "onboarding.connecting",
+      "active": true,
+      "locales": {
+        "en": "string/onboarding_connecting",
+        "zh-Hans": "string/onboarding_connecting"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "onboarding_default_name": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "onboarding.defaultName",
+      "active": true,
+      "locales": {
+        "en": "string/onboarding_default_name",
+        "zh-Hans": "string/onboarding_default_name"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "onboarding_first_setup": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "onboarding.firstSetup",
+      "active": true,
+      "locales": {
+        "en": "string/onboarding_first_setup",
+        "zh-Hans": "string/onboarding_first_setup"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "onboarding_found": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "onboarding.found %lld",
+      "active": true,
+      "locales": {
+        "en": "string/onboarding_found",
+        "zh-Hans": "string/onboarding_found"
+      },
+      "arguments": [
+        {
+          "index": 1,
+          "androidType": "%lld",
+          "androidSpecifier": "%1$%lld",
+          "sourceSpecifiers": [
+            "%lld"
+          ]
+        }
+      ],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "onboarding_grinder_kind": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "onboarding.grinderKind %@",
+      "active": true,
+      "locales": {
+        "en": "string/onboarding_grinder_kind",
+        "zh-Hans": "string/onboarding_grinder_kind"
+      },
+      "arguments": [
+        {
+          "index": 1,
+          "androidType": "%@",
+          "androidSpecifier": "%1$%@",
+          "sourceSpecifiers": [
+            "%@"
+          ]
+        }
+      ],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "onboarding_name_hint": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "onboarding.nameHint",
+      "active": true,
+      "locales": {
+        "en": "string/onboarding_name_hint",
+        "zh-Hans": "string/onboarding_name_hint"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "onboarding_name_label": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "onboarding.nameLabel",
+      "active": true,
+      "locales": {
+        "en": "string/onboarding_name_label",
+        "zh-Hans": "string/onboarding_name_label"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "onboarding_name_placeholder": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "onboarding.namePlaceholder",
+      "active": true,
+      "locales": {
+        "en": "string/onboarding_name_placeholder",
+        "zh-Hans": "string/onboarding_name_placeholder"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "onboarding_rescan": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "onboarding.rescan",
+      "active": true,
+      "locales": {
+        "en": "string/onboarding_rescan",
+        "zh-Hans": "string/onboarding_rescan"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "onboarding_scanning": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "onboarding.scanning",
+      "active": true,
+      "locales": {
+        "en": "string/onboarding_scanning",
+        "zh-Hans": "string/onboarding_scanning"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "onboarding_scanning_hint": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "onboarding.scanningHint",
+      "active": true,
+      "locales": {
+        "en": "string/onboarding_scanning_hint",
+        "zh-Hans": "string/onboarding_scanning_hint"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "onboarding_select_hint": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "onboarding.selectHint",
+      "active": true,
+      "locales": {
+        "en": "string/onboarding_select_hint",
+        "zh-Hans": "string/onboarding_select_hint"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "onboarding_signal_good": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "onboarding.signal.good",
+      "active": true,
+      "locales": {
+        "en": "string/onboarding_signal_good",
+        "zh-Hans": "string/onboarding_signal_good"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "onboarding_signal_strong": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "onboarding.signal.strong",
+      "active": true,
+      "locales": {
+        "en": "string/onboarding_signal_strong",
+        "zh-Hans": "string/onboarding_signal_strong"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "onboarding_skip": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "onboarding.skip",
+      "active": true,
+      "locales": {
+        "en": "string/onboarding_skip",
+        "zh-Hans": "string/onboarding_skip"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "onboarding_subtitle": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "onboarding.subtitle",
+      "active": true,
+      "locales": {
+        "en": "string/onboarding_subtitle",
+        "zh-Hans": "string/onboarding_subtitle"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "onboarding_title": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "onboarding.title",
+      "active": true,
+      "locales": {
+        "en": "string/onboarding_title",
+        "zh-Hans": "string/onboarding_title"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "params_add_step": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "params.addStep",
+      "active": true,
+      "locales": {
+        "en": "string/params_add_step",
+        "zh-Hans": "string/params_add_step"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "params_delete_step": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "params.deleteStep",
+      "active": true,
+      "locales": {
+        "en": "string/params_delete_step",
+        "zh-Hans": "string/params_delete_step"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "params_dose": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "params.dose",
+      "active": true,
+      "locales": {
+        "en": "string/params_dose",
+        "zh-Hans": "string/params_dose"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "params_dose_saved": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "params.dose.saved",
+      "active": true,
+      "locales": {
+        "en": "string/params_dose_saved",
+        "zh-Hans": "string/params_dose_saved"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "params_feed": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "params.feed",
+      "active": true,
+      "locales": {
+        "en": "string/params_feed",
+        "zh-Hans": "string/params_feed"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "params_grind": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "params.grind",
+      "active": true,
+      "locales": {
+        "en": "string/params_grind",
+        "zh-Hans": "string/params_grind"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "params_grinder_label": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "params.grinder.label",
+      "active": true,
+      "locales": {
+        "en": "string/params_grinder_label",
+        "zh-Hans": "string/params_grinder_label"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "params_grinder_required": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "params.grinder.required",
+      "active": true,
+      "locales": {
+        "en": "string/params_grinder_required",
+        "zh-Hans": "string/params_grinder_required"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "params_grinder_unassigned": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "params.grinder.unassigned",
+      "active": true,
+      "locales": {
+        "en": "string/params_grinder_unassigned",
+        "zh-Hans": "string/params_grinder_unassigned"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "params_hint": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "params.hint",
+      "active": true,
+      "locales": {
+        "en": "string/params_hint",
+        "zh-Hans": "string/params_hint"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "params_motor": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "params.motor",
+      "active": true,
+      "locales": {
+        "en": "string/params_motor",
+        "zh-Hans": "string/params_motor"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "params_section": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "params.section",
+      "active": true,
+      "locales": {
+        "en": "string/params_section",
+        "zh-Hans": "string/params_section"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "params_send_notice": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "params.send.notice",
+      "active": true,
+      "locales": {
+        "en": "string/params_send_notice",
+        "zh-Hans": "string/params_send_notice"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "params_sending": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "params.sending",
+      "active": true,
+      "locales": {
+        "en": "string/params_sending",
+        "zh-Hans": "string/params_sending"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "params_step": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "params.step %lld",
+      "active": true,
+      "locales": {
+        "en": "string/params_step",
+        "zh-Hans": "string/params_step"
+      },
+      "arguments": [
+        {
+          "index": 1,
+          "androidType": "%lld",
+          "androidSpecifier": "%1$%lld",
+          "sourceSpecifiers": [
+            "%lld"
+          ]
+        }
+      ],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "params_title": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "params.title",
+      "active": true,
+      "locales": {
+        "en": "string/params_title",
+        "zh-Hans": "string/params_title"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "profiles_add_bean": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "profiles.addBean",
+      "active": true,
+      "locales": {
+        "en": "string/profiles_add_bean",
+        "zh-Hans": "string/profiles_add_bean"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "profiles_add_bean_hint": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "profiles.addBean.hint",
+      "active": true,
+      "locales": {
+        "en": "string/profiles_add_bean_hint",
+        "zh-Hans": "string/profiles_add_bean_hint"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "profiles_all_linked": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "profiles.allLinked",
+      "active": true,
+      "locales": {
+        "en": "string/profiles_all_linked",
+        "zh-Hans": "string/profiles_all_linked"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "profiles_all_linked_title": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "profiles.allLinked.title",
+      "active": true,
+      "locales": {
+        "en": "string/profiles_all_linked_title",
+        "zh-Hans": "string/profiles_all_linked_title"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "profiles_associate_new_accept": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "profiles.associate.new.accept",
+      "active": true,
+      "locales": {
+        "en": "string/profiles_associate_new_accept",
+        "zh-Hans": "string/profiles_associate_new_accept"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "profiles_associate_new_count": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "profiles.associate.new.count %lld",
+      "active": true,
+      "locales": {
+        "en": "string/profiles_associate_new_count",
+        "zh-Hans": "string/profiles_associate_new_count"
+      },
+      "arguments": [
+        {
+          "index": 1,
+          "androidType": "%lld",
+          "androidSpecifier": "%1$%lld",
+          "sourceSpecifiers": [
+            "%lld"
+          ]
+        }
+      ],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "profiles_associate_new_dismiss": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "profiles.associate.new.dismiss",
+      "active": true,
+      "locales": {
+        "en": "string/profiles_associate_new_dismiss",
+        "zh-Hans": "string/profiles_associate_new_dismiss"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "profiles_associate_new_note": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "profiles.associate.new.note",
+      "active": true,
+      "locales": {
+        "en": "string/profiles_associate_new_note",
+        "zh-Hans": "string/profiles_associate_new_note"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "profiles_associate_new_title": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "profiles.associate.new.title",
+      "active": true,
+      "locales": {
+        "en": "string/profiles_associate_new_title",
+        "zh-Hans": "string/profiles_associate_new_title"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "profiles_badge_new": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "profiles.badge.new",
+      "active": true,
+      "locales": {
+        "en": "string/profiles_badge_new",
+        "zh-Hans": "string/profiles_badge_new"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "profiles_beans_hint": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "profiles.beans.hint",
+      "active": true,
+      "locales": {
+        "en": "string/profiles_beans_hint",
+        "zh-Hans": "string/profiles_beans_hint"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "profiles_delete_message": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "profiles.delete.message",
+      "active": true,
+      "locales": {
+        "en": "string/profiles_delete_message",
+        "zh-Hans": "string/profiles_delete_message"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "profiles_delete_title": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "profiles.delete.title",
+      "active": true,
+      "locales": {
+        "en": "string/profiles_delete_title",
+        "zh-Hans": "string/profiles_delete_title"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "profiles_edit_current": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "profiles.editCurrent",
+      "active": true,
+      "locales": {
+        "en": "string/profiles_edit_current",
+        "zh-Hans": "string/profiles_edit_current"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "profiles_empty": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "profiles.empty",
+      "active": true,
+      "locales": {
+        "en": "string/profiles_empty",
+        "zh-Hans": "string/profiles_empty"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "profiles_empty_title": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "profiles.empty.title",
+      "active": true,
+      "locales": {
+        "en": "string/profiles_empty_title",
+        "zh-Hans": "string/profiles_empty_title"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "profiles_grinder_add": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "profiles.grinder.add",
+      "active": true,
+      "locales": {
+        "en": "string/profiles_grinder_add",
+        "zh-Hans": "string/profiles_grinder_add"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "profiles_grinder_heading": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "profiles.grinder.heading",
+      "active": true,
+      "locales": {
+        "en": "string/profiles_grinder_heading",
+        "zh-Hans": "string/profiles_grinder_heading"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "profiles_grinder_hint": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "profiles.grinder.hint",
+      "active": true,
+      "locales": {
+        "en": "string/profiles_grinder_hint",
+        "zh-Hans": "string/profiles_grinder_hint"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "profiles_grinder_use": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "profiles.grinder.use",
+      "active": true,
+      "locales": {
+        "en": "string/profiles_grinder_use",
+        "zh-Hans": "string/profiles_grinder_use"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "profiles_heading": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "profiles.heading",
+      "active": true,
+      "locales": {
+        "en": "string/profiles_heading",
+        "zh-Hans": "string/profiles_heading"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "profiles_linked_beans": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "profiles.linkedBeans",
+      "active": true,
+      "locales": {
+        "en": "string/profiles_linked_beans",
+        "zh-Hans": "string/profiles_linked_beans"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "profiles_linked_count": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "profiles.linkedCount %lld",
+      "active": true,
+      "locales": {
+        "en": "string/profiles_linked_count",
+        "zh-Hans": "string/profiles_linked_count"
+      },
+      "arguments": [
+        {
+          "index": 1,
+          "androidType": "%lld",
+          "androidSpecifier": "%1$%lld",
+          "sourceSpecifiers": [
+            "%lld"
+          ]
+        }
+      ],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "profiles_name_heading": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "profiles.name.heading",
+      "active": true,
+      "locales": {
+        "en": "string/profiles_name_heading",
+        "zh-Hans": "string/profiles_name_heading"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "profiles_name_hint": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "profiles.name.hint",
+      "active": true,
+      "locales": {
+        "en": "string/profiles_name_hint",
+        "zh-Hans": "string/profiles_name_hint"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "profiles_name_placeholder": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "profiles.name.placeholder",
+      "active": true,
+      "locales": {
+        "en": "string/profiles_name_placeholder",
+        "zh-Hans": "string/profiles_name_placeholder"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "profiles_new": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "profiles.new",
+      "active": true,
+      "locales": {
+        "en": "string/profiles_new",
+        "zh-Hans": "string/profiles_new"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "profiles_new_long": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "profiles.newLong",
+      "active": true,
+      "locales": {
+        "en": "string/profiles_new_long",
+        "zh-Hans": "string/profiles_new_long"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "profiles_no_beans": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "profiles.noBeans",
+      "active": true,
+      "locales": {
+        "en": "string/profiles_no_beans",
+        "zh-Hans": "string/profiles_no_beans"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "profiles_save": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "profiles.save",
+      "active": true,
+      "locales": {
+        "en": "string/profiles_save",
+        "zh-Hans": "string/profiles_save"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "profiles_selected_count": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "profiles.selectedCount %lld",
+      "active": true,
+      "locales": {
+        "en": "string/profiles_selected_count",
+        "zh-Hans": "string/profiles_selected_count"
+      },
+      "arguments": [
+        {
+          "index": 1,
+          "androidType": "%lld",
+          "androidSpecifier": "%1$%lld",
+          "sourceSpecifiers": [
+            "%lld"
+          ]
+        }
+      ],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "profiles_show_finished": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "profiles.showFinished",
+      "active": true,
+      "locales": {
+        "en": "string/profiles_show_finished",
+        "zh-Hans": "string/profiles_show_finished"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "profiles_step_count": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "profiles.stepCount %lld",
+      "active": true,
+      "locales": {
+        "en": "string/profiles_step_count",
+        "zh-Hans": "string/profiles_step_count"
+      },
+      "arguments": [
+        {
+          "index": 1,
+          "androidType": "%lld",
+          "androidSpecifier": "%1$%lld",
+          "sourceSpecifiers": [
+            "%lld"
+          ]
+        }
+      ],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "profiles_subtitle": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "profiles.subtitle",
+      "active": true,
+      "locales": {
+        "en": "string/profiles_subtitle",
+        "zh-Hans": "string/profiles_subtitle"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "profiles_unlink_message": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "profiles.unlink.message",
+      "active": true,
+      "locales": {
+        "en": "string/profiles_unlink_message",
+        "zh-Hans": "string/profiles_unlink_message"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "profiles_unlink_title": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "profiles.unlink.title",
+      "active": true,
+      "locales": {
+        "en": "string/profiles_unlink_title",
+        "zh-Hans": "string/profiles_unlink_title"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "profiles_unlinked": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "profiles.unlinked",
+      "active": true,
+      "locales": {
+        "en": "string/profiles_unlinked",
+        "zh-Hans": "string/profiles_unlinked"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "push_not_in_place": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "push.not.in.place",
+      "active": true,
+      "locales": {
+        "en": "string/push_not_in_place",
+        "zh-Hans": "string/push_not_in_place"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "push_unconfirmed": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "push.unconfirmed",
+      "active": true,
+      "locales": {
+        "en": "string/push_unconfirmed",
+        "zh-Hans": "string/push_unconfirmed"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "ready_already_in_place": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "ready.alreadyInPlace",
+      "active": true,
+      "locales": {
+        "en": "string/ready_already_in_place",
+        "zh-Hans": "string/ready_already_in_place"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "ready_busy_hint": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "ready.busyHint",
+      "active": true,
+      "locales": {
+        "en": "string/ready_busy_hint",
+        "zh-Hans": "string/ready_busy_hint"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "ready_caption": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "ready.caption",
+      "active": true,
+      "locales": {
+        "en": "string/ready_caption",
+        "zh-Hans": "string/ready_caption"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "ready_connected": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "ready.connected",
+      "active": true,
+      "locales": {
+        "en": "string/ready_connected",
+        "zh-Hans": "string/ready_connected"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "ready_connecting_and_checking": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "ready.connectingAndChecking",
+      "active": true,
+      "locales": {
+        "en": "string/ready_connecting_and_checking",
+        "zh-Hans": "string/ready_connecting_and_checking"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "ready_device_ready": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "ready.deviceReady",
+      "active": true,
+      "locales": {
+        "en": "string/ready_device_ready",
+        "zh-Hans": "string/ready_device_ready"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "ready_heading": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "ready.heading",
+      "active": true,
+      "locales": {
+        "en": "string/ready_heading",
+        "zh-Hans": "string/ready_heading"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "ready_kicker": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "ready.kicker %@",
+      "active": true,
+      "locales": {
+        "en": "string/ready_kicker",
+        "zh-Hans": "string/ready_kicker"
+      },
+      "arguments": [
+        {
+          "index": 1,
+          "androidType": "%@",
+          "androidSpecifier": "%1$%@",
+          "sourceSpecifiers": [
+            "%@"
+          ]
+        }
+      ],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "ready_notice": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "ready.notice",
+      "active": true,
+      "locales": {
+        "en": "string/ready_notice",
+        "zh-Hans": "string/ready_notice"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "ready_parameter_adjusting": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "ready.parameterAdjusting",
+      "active": true,
+      "locales": {
+        "en": "string/ready_parameter_adjusting",
+        "zh-Hans": "string/ready_parameter_adjusting"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "ready_physical": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "ready.physical",
+      "active": true,
+      "locales": {
+        "en": "string/ready_physical",
+        "zh-Hans": "string/ready_physical"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "ready_physical_grinding": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "ready.physicalGrinding",
+      "active": true,
+      "locales": {
+        "en": "string/ready_physical_grinding",
+        "zh-Hans": "string/ready_physical_grinding"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "ready_physical_prompt": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "ready.physicalPrompt",
+      "active": true,
+      "locales": {
+        "en": "string/ready_physical_prompt",
+        "zh-Hans": "string/ready_physical_prompt"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "ready_preparing": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "ready.preparing",
+      "active": true,
+      "locales": {
+        "en": "string/ready_preparing",
+        "zh-Hans": "string/ready_preparing"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "ready_ready_hint": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "ready.readyHint",
+      "active": true,
+      "locales": {
+        "en": "string/ready_ready_hint",
+        "zh-Hans": "string/ready_ready_hint"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "ready_resync": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "ready.resync",
+      "active": true,
+      "locales": {
+        "en": "string/ready_resync",
+        "zh-Hans": "string/ready_resync"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "ready_resync_required": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "ready.resyncRequired",
+      "active": true,
+      "locales": {
+        "en": "string/ready_resync_required",
+        "zh-Hans": "string/ready_resync_required"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "ready_retry_connection": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "ready.retryConnection",
+      "active": true,
+      "locales": {
+        "en": "string/ready_retry_connection",
+        "zh-Hans": "string/ready_retry_connection"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "ready_sent": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "ready.sent",
+      "active": true,
+      "locales": {
+        "en": "string/ready_sent",
+        "zh-Hans": "string/ready_sent"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "ready_state_pending": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "ready.statePending",
+      "active": true,
+      "locales": {
+        "en": "string/ready_state_pending",
+        "zh-Hans": "string/ready_state_pending"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "ready_step_ready": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "ready.stepReady %lld",
+      "active": true,
+      "locales": {
+        "en": "string/ready_step_ready",
+        "zh-Hans": "string/ready_step_ready"
+      },
+      "arguments": [
+        {
+          "index": 1,
+          "androidType": "%lld",
+          "androidSpecifier": "%1$%lld",
+          "sourceSpecifiers": [
+            "%lld"
+          ]
+        }
+      ],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "ready_step_syncing": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "ready.stepSyncing %lld",
+      "active": true,
+      "locales": {
+        "en": "string/ready_step_syncing",
+        "zh-Hans": "string/ready_step_syncing"
+      },
+      "arguments": [
+        {
+          "index": 1,
+          "androidType": "%lld",
+          "androidSpecifier": "%1$%lld",
+          "sourceSpecifiers": [
+            "%lld"
+          ]
+        }
+      ],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "ready_sync_failed_heading": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "ready.syncFailedHeading",
+      "active": true,
+      "locales": {
+        "en": "string/ready_sync_failed_heading",
+        "zh-Hans": "string/ready_sync_failed_heading"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "ready_sync_failed_hint": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "ready.syncFailedHint",
+      "active": true,
+      "locales": {
+        "en": "string/ready_sync_failed_hint",
+        "zh-Hans": "string/ready_sync_failed_hint"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "ready_syncing_heading": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "ready.syncingHeading",
+      "active": true,
+      "locales": {
+        "en": "string/ready_syncing_heading",
+        "zh-Hans": "string/ready_syncing_heading"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "ready_syncing_hint": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "ready.syncingHint",
+      "active": true,
+      "locales": {
+        "en": "string/ready_syncing_hint",
+        "zh-Hans": "string/ready_syncing_hint"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "ready_title": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "ready.title",
+      "active": true,
+      "locales": {
+        "en": "string/ready_title",
+        "zh-Hans": "string/ready_title"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "record_add": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "record.add",
+      "active": true,
+      "locales": {
+        "en": "string/record_add",
+        "zh-Hans": "string/record_add"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "record_after": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "record.after",
+      "active": true,
+      "locales": {
+        "en": "string/record_after",
+        "zh-Hans": "string/record_after"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "record_after_hint": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "record.after.hint",
+      "active": true,
+      "locales": {
+        "en": "string/record_after_hint",
+        "zh-Hans": "string/record_after_hint"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "record_annotation": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "record.annotation",
+      "active": true,
+      "locales": {
+        "en": "string/record_annotation",
+        "zh-Hans": "string/record_annotation"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "record_beans": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "record.beans",
+      "active": true,
+      "locales": {
+        "en": "string/record_beans",
+        "zh-Hans": "string/record_beans"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "record_brew_time": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "record.brewTime",
+      "active": true,
+      "locales": {
+        "en": "string/record_brew_time",
+        "zh-Hans": "string/record_brew_time"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "record_complete": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "record.complete",
+      "active": true,
+      "locales": {
+        "en": "string/record_complete",
+        "zh-Hans": "string/record_complete"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "record_config": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "record.config",
+      "active": true,
+      "locales": {
+        "en": "string/record_config",
+        "zh-Hans": "string/record_config"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "record_current": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "record.current",
+      "active": true,
+      "locales": {
+        "en": "string/record_current",
+        "zh-Hans": "string/record_current"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "record_delete_message": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "record.delete.message",
+      "active": true,
+      "locales": {
+        "en": "string/record_delete_message",
+        "zh-Hans": "string/record_delete_message"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "record_delete_title": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "record.delete.title",
+      "active": true,
+      "locales": {
+        "en": "string/record_delete_title",
+        "zh-Hans": "string/record_delete_title"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "record_detail": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "record.detail",
+      "active": true,
+      "locales": {
+        "en": "string/record_detail",
+        "zh-Hans": "string/record_detail"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "record_drink": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "record.drink",
+      "active": true,
+      "locales": {
+        "en": "string/record_drink",
+        "zh-Hans": "string/record_drink"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "record_duration": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "record.duration %lld",
+      "active": true,
+      "locales": {
+        "en": "string/record_duration",
+        "zh-Hans": "string/record_duration"
+      },
+      "arguments": [
+        {
+          "index": 1,
+          "androidType": "%lld",
+          "androidSpecifier": "%1$%lld",
+          "sourceSpecifiers": [
+            "%lld"
+          ]
+        }
+      ],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "record_empty": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "record.empty",
+      "active": true,
+      "locales": {
+        "en": "string/record_empty",
+        "zh-Hans": "string/record_empty"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "record_empty_title": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "record.empty.title",
+      "active": true,
+      "locales": {
+        "en": "string/record_empty_title",
+        "zh-Hans": "string/record_empty_title"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "record_ended_at": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "record.endedAt",
+      "active": true,
+      "locales": {
+        "en": "string/record_ended_at",
+        "zh-Hans": "string/record_ended_at"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "record_executed_steps": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "record.executedSteps %lld %lld",
+      "active": true,
+      "locales": {
+        "en": "string/record_executed_steps",
+        "zh-Hans": "string/record_executed_steps"
+      },
+      "arguments": [
+        {
+          "index": 1,
+          "androidType": "%1$lld",
+          "androidSpecifier": "%1$%1$lld",
+          "sourceSpecifiers": [
+            "%1$lld"
+          ]
+        },
+        {
+          "index": 2,
+          "androidType": "%2$lld",
+          "androidSpecifier": "%2$%2$lld",
+          "sourceSpecifiers": [
+            "%2$lld"
+          ]
+        }
+      ],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "record_grinder": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "record.grinder",
+      "active": true,
+      "locales": {
+        "en": "string/record_grinder",
+        "zh-Hans": "string/record_grinder"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "record_incomplete": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "record.incomplete",
+      "active": true,
+      "locales": {
+        "en": "string/record_incomplete",
+        "zh-Hans": "string/record_incomplete"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "record_liquid_weight": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "record.liquidWeight",
+      "active": true,
+      "locales": {
+        "en": "string/record_liquid_weight",
+        "zh-Hans": "string/record_liquid_weight"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "record_manual": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "record.manual",
+      "active": true,
+      "locales": {
+        "en": "string/record_manual",
+        "zh-Hans": "string/record_manual"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "record_manual_stop": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "record.manualStop",
+      "active": true,
+      "locales": {
+        "en": "string/record_manual_stop",
+        "zh-Hans": "string/record_manual_stop"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "record_multi_step_manual_hint": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "record.multiStepManualHint",
+      "active": true,
+      "locales": {
+        "en": "string/record_multi_step_manual_hint",
+        "zh-Hans": "string/record_multi_step_manual_hint"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "record_notes": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "record.notes",
+      "active": true,
+      "locales": {
+        "en": "string/record_notes",
+        "zh-Hans": "string/record_notes"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "record_origin_app": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "record.origin.app",
+      "active": true,
+      "locales": {
+        "en": "string/record_origin_app",
+        "zh-Hans": "string/record_origin_app"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "record_origin_physical": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "record.origin.physical",
+      "active": true,
+      "locales": {
+        "en": "string/record_origin_physical",
+        "zh-Hans": "string/record_origin_physical"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "record_pending": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "record.pending",
+      "active": true,
+      "locales": {
+        "en": "string/record_pending",
+        "zh-Hans": "string/record_pending"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "record_physical": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "record.physical",
+      "active": true,
+      "locales": {
+        "en": "string/record_physical",
+        "zh-Hans": "string/record_physical"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "record_rating": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "record.rating",
+      "active": true,
+      "locales": {
+        "en": "string/record_rating",
+        "zh-Hans": "string/record_rating"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "record_reconcile": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "record.reconcile",
+      "active": true,
+      "locales": {
+        "en": "string/record_reconcile",
+        "zh-Hans": "string/record_reconcile"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "record_reconcile_new": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "record.reconcileNew",
+      "active": true,
+      "locales": {
+        "en": "string/record_reconcile_new",
+        "zh-Hans": "string/record_reconcile_new"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "record_save": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "record.save",
+      "active": true,
+      "locales": {
+        "en": "string/record_save",
+        "zh-Hans": "string/record_save"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "record_select": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "record.select",
+      "active": true,
+      "locales": {
+        "en": "string/record_select",
+        "zh-Hans": "string/record_select"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "record_snapshot": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "record.snapshot",
+      "active": true,
+      "locales": {
+        "en": "string/record_snapshot",
+        "zh-Hans": "string/record_snapshot"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "record_started_at": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "record.startedAt",
+      "active": true,
+      "locales": {
+        "en": "string/record_started_at",
+        "zh-Hans": "string/record_started_at"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "record_step_count": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "record.stepCount %lld",
+      "active": true,
+      "locales": {
+        "en": "string/record_step_count",
+        "zh-Hans": "string/record_step_count"
+      },
+      "arguments": [
+        {
+          "index": 1,
+          "androidType": "%lld",
+          "androidSpecifier": "%1$%lld",
+          "sourceSpecifiers": [
+            "%lld"
+          ]
+        }
+      ],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "record_unrated": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "record.unrated",
+      "active": true,
+      "locales": {
+        "en": "string/record_unrated",
+        "zh-Hans": "string/record_unrated"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "records_disabled": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "records.disabled",
+      "active": true,
+      "locales": {
+        "en": "string/records_disabled",
+        "zh-Hans": "string/records_disabled"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "records_filter_all": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "records.filter.all",
+      "active": true,
+      "locales": {
+        "en": "string/records_filter_all",
+        "zh-Hans": "string/records_filter_all"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "records_no_pending": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "records.noPending",
+      "active": true,
+      "locales": {
+        "en": "string/records_no_pending",
+        "zh-Hans": "string/records_no_pending"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "records_no_pending_title": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "records.noPending.title",
+      "active": true,
+      "locales": {
+        "en": "string/records_no_pending_title",
+        "zh-Hans": "string/records_no_pending_title"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "records_subtitle": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "records.subtitle",
+      "active": true,
+      "locales": {
+        "en": "string/records_subtitle",
+        "zh-Hans": "string/records_subtitle"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "safety_acknowledge": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "safety.acknowledge",
+      "active": true,
+      "locales": {
+        "en": "string/safety_acknowledge",
+        "zh-Hans": "string/safety_acknowledge"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "safety_bluetooth_body": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "safety.bluetooth.body",
+      "active": true,
+      "locales": {
+        "en": "string/safety_bluetooth_body",
+        "zh-Hans": "string/safety_bluetooth_body"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "safety_bluetooth_title": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "safety.bluetooth.title",
+      "active": true,
+      "locales": {
+        "en": "string/safety_bluetooth_title",
+        "zh-Hans": "string/safety_bluetooth_title"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "safety_compatibility": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "safety.compatibility",
+      "active": true,
+      "locales": {
+        "en": "string/safety_compatibility",
+        "zh-Hans": "string/safety_compatibility"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "safety_manual_body": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "safety.manual.body",
+      "active": true,
+      "locales": {
+        "en": "string/safety_manual_body",
+        "zh-Hans": "string/safety_manual_body"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "safety_manual_title": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "safety.manual.title",
+      "active": true,
+      "locales": {
+        "en": "string/safety_manual_title",
+        "zh-Hans": "string/safety_manual_title"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "safety_monitor_body": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "safety.monitor.body",
+      "active": true,
+      "locales": {
+        "en": "string/safety_monitor_body",
+        "zh-Hans": "string/safety_monitor_body"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "safety_monitor_title": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "safety.monitor.title",
+      "active": true,
+      "locales": {
+        "en": "string/safety_monitor_title",
+        "zh-Hans": "string/safety_monitor_title"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "safety_stop_body": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "safety.stop.body",
+      "active": true,
+      "locales": {
+        "en": "string/safety_stop_body",
+        "zh-Hans": "string/safety_stop_body"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "safety_stop_title": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "safety.stop.title",
+      "active": true,
+      "locales": {
+        "en": "string/safety_stop_title",
+        "zh-Hans": "string/safety_stop_title"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "safety_title": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "safety.title",
+      "active": true,
+      "locales": {
+        "en": "string/safety_title",
+        "zh-Hans": "string/safety_title"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "session_background_permission_denied": {
+      "androidType": "string",
+      "origin": "android-platform",
+      "xcstringsKey": null,
+      "active": false,
+      "locales": {
+        "en": "string/session_background_permission_denied",
+        "zh-Hans": "string/session_background_permission_denied"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": [
+        "Android nearby-devices/background lifecycle feedback."
+      ]
+    },
+    "session_completed": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "session.completed",
+      "active": true,
+      "locales": {
+        "en": "string/session_completed",
+        "zh-Hans": "string/session_completed"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "session_elapsed": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "session.elapsed",
+      "active": true,
+      "locales": {
+        "en": "string/session_elapsed",
+        "zh-Hans": "string/session_elapsed"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "session_stop_message": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "session.stop.message",
+      "active": true,
+      "locales": {
+        "en": "string/session_stop_message",
+        "zh-Hans": "string/session_stop_message"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "session_unconfirmed": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "session.unconfirmed",
+      "active": true,
+      "locales": {
+        "en": "string/session_unconfirmed",
+        "zh-Hans": "string/session_unconfirmed"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "settings_app_control_disabled": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "settings.appControlDisabled",
+      "active": true,
+      "locales": {
+        "en": "string/settings_app_control_disabled",
+        "zh-Hans": "string/settings_app_control_disabled"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "settings_app_control_disabled_hint": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "settings.appControlDisabled.hint",
+      "active": true,
+      "locales": {
+        "en": "string/settings_app_control_disabled_hint",
+        "zh-Hans": "string/settings_app_control_disabled_hint"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "settings_control": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "settings.control",
+      "active": true,
+      "locales": {
+        "en": "string/settings_control",
+        "zh-Hans": "string/settings_control"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "settings_default": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "settings.default",
+      "active": true,
+      "locales": {
+        "en": "string/settings_default",
+        "zh-Hans": "string/settings_default"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "settings_grinders": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "settings.grinders",
+      "active": true,
+      "locales": {
+        "en": "string/settings_grinders",
+        "zh-Hans": "string/settings_grinders"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "settings_hint": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "settings.hint",
+      "active": true,
+      "locales": {
+        "en": "string/settings_hint",
+        "zh-Hans": "string/settings_hint"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "settings_language": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "settings.language",
+      "active": true,
+      "locales": {
+        "en": "string/settings_language",
+        "zh-Hans": "string/settings_language"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "settings_language_en": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "settings.language.en",
+      "active": true,
+      "locales": {
+        "en": "string/settings_language_en",
+        "zh-Hans": "string/settings_language_en"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "settings_language_system": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "settings.language.system",
+      "active": true,
+      "locales": {
+        "en": "string/settings_language_system",
+        "zh-Hans": "string/settings_language_system"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "settings_language_zh_hans": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "settings.language.zhHans",
+      "active": true,
+      "locales": {
+        "en": "string/settings_language_zh_hans",
+        "zh-Hans": "string/settings_language_zh_hans"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "settings_pair_grinder": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "settings.pairGrinder",
+      "active": true,
+      "locales": {
+        "en": "string/settings_pair_grinder",
+        "zh-Hans": "string/settings_pair_grinder"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "settings_paired": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "settings.paired",
+      "active": true,
+      "locales": {
+        "en": "string/settings_paired",
+        "zh-Hans": "string/settings_paired"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "settings_paired_count": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "settings.pairedCount %lld",
+      "active": true,
+      "locales": {
+        "en": "string/settings_paired_count",
+        "zh-Hans": "string/settings_paired_count"
+      },
+      "arguments": [
+        {
+          "index": 1,
+          "androidType": "%lld",
+          "androidSpecifier": "%1$%lld",
+          "sourceSpecifiers": [
+            "%lld"
+          ]
+        }
+      ],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "settings_record_new_grinds": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "settings.recordNewGrinds",
+      "active": true,
+      "locales": {
+        "en": "string/settings_record_new_grinds",
+        "zh-Hans": "string/settings_record_new_grinds"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "settings_record_new_grinds_hint": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "settings.recordNewGrinds.hint",
+      "active": true,
+      "locales": {
+        "en": "string/settings_record_new_grinds_hint",
+        "zh-Hans": "string/settings_record_new_grinds_hint"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "settings_records": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "settings.records",
+      "active": true,
+      "locales": {
+        "en": "string/settings_records",
+        "zh-Hans": "string/settings_records"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "settings_safety": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "settings.safety",
+      "active": true,
+      "locales": {
+        "en": "string/settings_safety",
+        "zh-Hans": "string/settings_safety"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "settings_scanning": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "settings.scanning",
+      "active": true,
+      "locales": {
+        "en": "string/settings_scanning",
+        "zh-Hans": "string/settings_scanning"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "settings_set_default": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "settings.setDefault",
+      "active": true,
+      "locales": {
+        "en": "string/settings_set_default",
+        "zh-Hans": "string/settings_set_default"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "settings_subtitle": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "settings.subtitle",
+      "active": true,
+      "locales": {
+        "en": "string/settings_subtitle",
+        "zh-Hans": "string/settings_subtitle"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "start_failed": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "start.failed",
+      "active": true,
+      "locales": {
+        "en": "string/start_failed",
+        "zh-Hans": "string/start_failed"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "start_unconfirmed": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "start.unconfirmed",
+      "active": true,
+      "locales": {
+        "en": "string/start_unconfirmed",
+        "zh-Hans": "string/start_unconfirmed"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "state_connected": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "state.connected",
+      "active": true,
+      "locales": {
+        "en": "string/state_connected",
+        "zh-Hans": "string/state_connected"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "state_connecting": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "state.connecting",
+      "active": true,
+      "locales": {
+        "en": "string/state_connecting",
+        "zh-Hans": "string/state_connecting"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "state_dirty": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "state.dirty",
+      "active": true,
+      "locales": {
+        "en": "string/state_dirty",
+        "zh-Hans": "string/state_dirty"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "state_grinding": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "state.grinding",
+      "active": true,
+      "locales": {
+        "en": "string/state_grinding",
+        "zh-Hans": "string/state_grinding"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "state_not_connected": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "state.notConnected",
+      "active": true,
+      "locales": {
+        "en": "string/state_not_connected",
+        "zh-Hans": "string/state_not_connected"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "state_starting": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "state.starting",
+      "active": true,
+      "locales": {
+        "en": "string/state_starting",
+        "zh-Hans": "string/state_starting"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "state_system": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "state.system",
+      "active": true,
+      "locales": {
+        "en": "string/state_system",
+        "zh-Hans": "string/state_system"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "state_unknown": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "state.unknown",
+      "active": true,
+      "locales": {
+        "en": "string/state_unknown",
+        "zh-Hans": "string/state_unknown"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "tab_beans": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "tab.beans",
+      "active": true,
+      "locales": {
+        "en": "string/tab_beans",
+        "zh-Hans": "string/tab_beans"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "tab_drinks": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "tab.drinks",
+      "active": true,
+      "locales": {
+        "en": "string/tab_drinks",
+        "zh-Hans": "string/tab_drinks"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "tab_records": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "tab.records",
+      "active": true,
+      "locales": {
+        "en": "string/tab_records",
+        "zh-Hans": "string/tab_records"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "tab_settings": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "tab.settings",
+      "active": true,
+      "locales": {
+        "en": "string/tab_settings",
+        "zh-Hans": "string/tab_settings"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "taste_acidity": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "taste.acidity",
+      "active": true,
+      "locales": {
+        "en": "string/taste_acidity",
+        "zh-Hans": "string/taste_acidity"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "taste_acidity_note": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "taste.acidity.note",
+      "active": true,
+      "locales": {
+        "en": "string/taste_acidity_note",
+        "zh-Hans": "string/taste_acidity_note"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "taste_astringency": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "taste.astringency",
+      "active": true,
+      "locales": {
+        "en": "string/taste_astringency",
+        "zh-Hans": "string/taste_astringency"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "taste_astringency_note": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "taste.astringency.note",
+      "active": true,
+      "locales": {
+        "en": "string/taste_astringency_note",
+        "zh-Hans": "string/taste_astringency_note"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "taste_bitterness": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "taste.bitterness",
+      "active": true,
+      "locales": {
+        "en": "string/taste_bitterness",
+        "zh-Hans": "string/taste_bitterness"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "taste_bitterness_note": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "taste.bitterness.note",
+      "active": true,
+      "locales": {
+        "en": "string/taste_bitterness_note",
+        "zh-Hans": "string/taste_bitterness_note"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "taste_sweetness": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "taste.sweetness",
+      "active": true,
+      "locales": {
+        "en": "string/taste_sweetness",
+        "zh-Hans": "string/taste_sweetness"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "taste_sweetness_note": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "taste.sweetness.note",
+      "active": true,
+      "locales": {
+        "en": "string/taste_sweetness_note",
+        "zh-Hans": "string/taste_sweetness_note"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "toast_bean_finished": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "toast.bean.finished",
+      "active": true,
+      "locales": {
+        "en": "string/toast_bean_finished",
+        "zh-Hans": "string/toast_bean_finished"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "toast_bean_reactivated": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "toast.bean.reactivated",
+      "active": true,
+      "locales": {
+        "en": "string/toast_bean_reactivated",
+        "zh-Hans": "string/toast_bean_reactivated"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "toast_bean_saved": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "toast.bean.saved",
+      "active": true,
+      "locales": {
+        "en": "string/toast_bean_saved",
+        "zh-Hans": "string/toast_bean_saved"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "toast_drink_deleted": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "toast.drink.deleted",
+      "active": true,
+      "locales": {
+        "en": "string/toast_drink_deleted",
+        "zh-Hans": "string/toast_drink_deleted"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "toast_drink_saved": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "toast.drink.saved",
+      "active": true,
+      "locales": {
+        "en": "string/toast_drink_saved",
+        "zh-Hans": "string/toast_drink_saved"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "toast_drink_updated": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "toast.drink.updated",
+      "active": true,
+      "locales": {
+        "en": "string/toast_drink_updated",
+        "zh-Hans": "string/toast_drink_updated"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "toast_saved": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "toast.saved",
+      "active": true,
+      "locales": {
+        "en": "string/toast_saved",
+        "zh-Hans": "string/toast_saved"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    },
+    "unit_second_short": {
+      "androidType": "string",
+      "origin": "xcstrings",
+      "xcstringsKey": "unit.second.short",
+      "active": true,
+      "locales": {
+        "en": "string/unit_second_short",
+        "zh-Hans": "string/unit_second_short"
+      },
+      "arguments": [],
+      "formatted": true,
+      "pluralCategories": {},
+      "notes": []
+    }
+  },
+  "omittedXcstringsKeys": {
+    "placeholder.m0": "Unused milestone placeholder; no Android UI references it.",
+    "placeholder.m2": "Unused milestone placeholder; no Android UI references it.",
+    "reconnect.connectAll": "Unused after ADR 0019 removed the automatic reconnect prompt.",
+    "reconnect.description": "Unused after ADR 0019 removed the automatic reconnect prompt.",
+    "reconnect.ignore": "Unused after ADR 0019 removed the automatic reconnect prompt.",
+    "reconnect.note": "Unused after ADR 0019 removed the automatic reconnect prompt.",
+    "reconnect.title": "Unused after ADR 0019 removed the automatic reconnect prompt."
+  },
+  "adaptations": [
+    "capture.humidity (capture_humidity) [en]: literal '%' without placeholders -> emitted formatted=\"false\" so getString() renders a single '%'.",
+    "capture.humidity (capture_humidity) [zh-Hans]: literal '%' without placeholders -> emitted formatted=\"false\" so getString() renders a single '%'.",
+    "drinks.profileCount %lld (drinks_profile_count) [zh-Hans]: plain xcstrings stringUnit mapped to <item quantity=\"other\"> because the key is plural in another locale and CLDR Chinese has only the 'other' plural category.",
+    "placeholder.m0: omitted from Android resources. Unused milestone placeholder; no Android UI references it.",
+    "placeholder.m2: omitted from Android resources. Unused milestone placeholder; no Android UI references it.",
+    "reconnect.connectAll: omitted from Android resources. Unused after ADR 0019 removed the automatic reconnect prompt.",
+    "reconnect.description: omitted from Android resources. Unused after ADR 0019 removed the automatic reconnect prompt.",
+    "reconnect.ignore: omitted from Android resources. Unused after ADR 0019 removed the automatic reconnect prompt.",
+    "reconnect.note: omitted from Android resources. Unused after ADR 0019 removed the automatic reconnect prompt.",
+    "reconnect.title: omitted from Android resources. Unused after ADR 0019 removed the automatic reconnect prompt.",
+    "drinks_move_up: retained as an explicit Android platform resource; TalkBack action for moving a drink up.",
+    "drinks_move_down: retained as an explicit Android platform resource; TalkBack action for moving a drink down.",
+    "notification_permission_denied: retained as an explicit Android platform resource; Android notification-permission feedback; grinding is not blocked.",
+    "session_background_permission_denied: retained as an explicit Android platform resource; Android nearby-devices/background lifecycle feedback."
+  ],
+  "anomalies": [
+    "drinks.delete.confirm %lld [en]: uses parenthetical pluralization 'Delete Drink and %lld Profile(s)' as a plain string, preserved as <string> (not converted to <plurals>).",
+    "drinks.delete.message %lld [en]: uses parenthetical pluralization '%lld grind profile(s) will also be deleted. Beans and existing records will be kept.' as a plain string, preserved as <string> (not converted to <plurals>)."
+  ]
+}
